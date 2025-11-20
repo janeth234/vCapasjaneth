@@ -10,13 +10,13 @@
             $ps=$cn->prepare($sql); 
             $ps->execute(); 
             $filas=$ps->fetchAll(); 
-            $categorias= array(); 
+            $categoria= array(); 
             foreach($filas as $C){ 
-                $cate=new Categoria();  
-                $cate->setIdCategoria($C[0]);
-                $cate->setNombre($C[1]);
-                $cate->setIdFamilia($C[2]);
-                array_push($categorias, $cate); 
+                $catg=new Categoria();  
+                $catg->setIdCategoria($C[0]);
+                $catg->setNombre($C[1]);
+                $catg->setIdFamilia($C[2]);
+                array_push($categorias, $catg); 
             }
             return $categorias; 
         }

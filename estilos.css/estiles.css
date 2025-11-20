@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingreso de Datos</title>
+     <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #fff;
+            width: 500px;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        label {
+            font-weight: 600;
+            color: #444;
+            margin-top: 10px;
+            display: block;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 6px;
+            border: 1px solid #cbd1d9;
+            font-size: 15px;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #1a73e8;
+            box-shadow: 0 0 6px rgba(26, 115, 232, 0.3);
+            outline: none;
+        }
+
+        .botones {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .botones button {
+            width: 23%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+        }
+
+        .guardar { background: #1a73e8; }
+        .guardar:hover { background: #0c47a1; }
+
+        .modificar { background: #f9a825; }
+        .modificar:hover { background: #c17900; }
+
+        .eliminar { background: #e53935; }
+        .eliminar:hover { background: #b71c1c; }
+
+        .cargar { background: #43a047; }
+        .cargar:hover { background: #2e7031; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Ingreso de Datos</h2>
+
+        <form>
+            <label>Familia</label>
+            <input type="text" placeholder="Ingrese la familia" required>
+
+            <label>Categoría</label>
+            <input type="text" placeholder="Ingrese la categoría" required>
+
+            <label>Cliente</label>
+            <input type="text" placeholder="Ingrese el nombre del cliente" required>
+
+            <label>Tipo</label>
+            <select required>
+                <option value="">Seleccione</option>
+                <option>Natural</option>
+                <option>Jurídico</option>
+            </select>
+
+            <div class="botones">
+                <button type="button" class="guardar">Guardar</button>
+                <button type="button" class="modificar">Modificar</button>
+                <button type="button" class="eliminar">Eliminar</button>
+                <button type="button" class="cargar">Cargar</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
